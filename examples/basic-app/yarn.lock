@@ -302,7 +302,7 @@ react@^18.3.1:
   dependencies:
     loose-envify "^1.1.0"
 
-rolldown@~1.1.5:
+rolldown@~1.1.7:
   version "1.1.8"
   resolved "https://registry.yarnpkg.com/rolldown/-/rolldown-1.1.8.tgz#9f9347f8582f383057aa1f4c48c74cd9bd8b43c6"
   integrity sha512-YvKOji41VFBeXSo2yPDwZDI+0k4MY6zpRDDHjVdfeiVJB2KvOfGuXAKlLtrS2cgMNd9kCBxM9Z+gmuc0H84UOw==
@@ -373,15 +373,15 @@ use-sync-external-store@^1.6.0:
   resolved "https://registry.yarnpkg.com/use-sync-external-store/-/use-sync-external-store-1.6.0.tgz#b174bfa65cb2b526732d9f2ac0a408027876f32d"
   integrity sha512-Pp6GSwGP/NrPIrxVFAIkOQeyw8lFenOHijQWkUTrDvrF4ALqylP2C/KCkeS9dpUM3KvYRQhna5vt7IL95+ZQ9w==
 
-vite@^8.1.6:
-  version "8.1.6"
-  resolved "https://registry.yarnpkg.com/vite/-/vite-8.1.6.tgz#77f27cfb40c29d02bc60490b01d983e0ecb9a394"
-  integrity sha512-aRAHIxx5SW5zc1sMqFwJU/t5qaFfXb5Hj0J7W0VXihu/X99+346tz6080tO1T1xVIJORX/b3zVTXGFqUXh35uw==
+vite@^8.1.7:
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/vite/-/vite-8.1.7.tgz#e87123b0e0185cb3f7e142dfb5baa8ee8020c35e"
+  integrity sha512-VUfShUOzJPHXz1o6YpAy92kkbuke3SWfEnHzFKg6oIc+tfXHgSiIz36RhKR4UP0FvJaY8Ku/NPFjMRodAccWWg==
   dependencies:
     lightningcss "^1.32.0"
     picomatch "^4.0.5"
     postcss "^8.5.17"
-    rolldown "~1.1.5"
+    rolldown "~1.1.7"
     tinyglobby "^0.2.17"
   optionalDependencies:
     fsevents "~2.3.3"
